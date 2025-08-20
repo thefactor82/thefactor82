@@ -1,16 +1,30 @@
-## Hi there 👋
+## TheFactor82
 
-<!--
-**thefactor82/thefactor82** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📖 &nbsp;About Me
 
-Here are some ideas to get you started:
+- 💻 &nbsp; IT System Administrator in Italy
+- ⚡️ &nbsp; Admin of <a href="https://www.aliasrevoltmaster.com/forum">ALIASREVOLTMASTER</a>, the Italian Community about Re-Volt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 &nbsp;Scripting Languages
+
+  ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
+  ![Bash](https://img.shields.io/badge/-Bash-333333?style=flat&logo=gnubash)
+  ![Powershell](https://img.shields.io/badge/-Powershell-333333?style=flat&logo=gitforwindows)
+
+   ... and a little of ...
+
+  ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
+  ![CSS3](https://img.shields.io/badge/-CSS3-333333?style=flat&logo=css&logoColor=1572B6)
+  ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
+  ![AutoIt](https://img.shields.io/badge/-AutoIt-333333?style=flat&logo=autoit)
+
+---
+
+### 🤝🏻 &nbsp;Connect with Me 
+
+<p align="center">
+<a href="https://www.aliasrevoltmaster.com/forum"><img alt="Website" src="https://img.shields.io/badge/website-www.aliasrevoltmaster.com-green"></a>
+<a href="https://www.linkedin.com/in/mariomatteis/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-mariomatteis-blue"></a>
+</p>
